@@ -1,8 +1,9 @@
 
+
 programa
 {
     // Limites do sistema
-    const inteiro MAX = 40
+    const inteiro MAX = 100
 
     // Vetores de livros
     cadeia livros[MAX]
@@ -18,3 +19,10 @@ programa
     inteiro livroEmprestado[MAX]
     inteiro alunoEmprestimo[MAX]
     inteiro diaDevolucao[MAX]
+    logico devolvido[MAX]
+    inteiro quantidadeEmprestimos = 0
+
+    // Verifica se o aluno possui livro atrasado
+    funcao logico alunoAtrasado(inteiro codigoAluno)
+    {
+        inteiro i
